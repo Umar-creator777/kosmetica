@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+\<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dior - Премиальная косметика</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-spa"></i> Luminance
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Главная</a></li>
+                    <li class="nav-item"><a href="#skincare" class="nav-link">Уход за кожей</a></li>
+                    <li class="nav-item"><a href="#makeup" class="nav-link">Макияж</a></li>
+                    <li class="nav-item"><a href="#haircare" class="nav-link">Уход за волосами</a></li>
+                    <li class="nav-item"><a href="#perfume" class="nav-link">Парфюмерия</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">О нас</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Categories Navigation -->
+    <nav class="categories-nav" id="categoriesNav">
+        <div class="container categories-container">
+            <button class="category-btn active" data-target="skincare">
+                <i class="fas fa-leaf"></i> Уход за кожей
+            </button>
+            <button class="category-btn" data-target="makeup">
+                <i class="fas fa-palette"></i> Макияж
+            </button>
+            <button class="category-btn" data-target="haircare">
+                <i class="fas fa-air-freshener"></i> Уход за волосами
+            </button>
+            <button class="category-btn" data-target="perfume">
+                <i class="fas fa-wind"></i> Парфюмерия
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Красота начинается с <span>Luminance</span></h1>
+                <p>Откройте для себя косметику премиум-класса, созданную для подчеркивания вашей естественной красоты. Наши продукты сочетают в себе последние научные достижения и натуральные ингредиенты.</p>
+                <a href="#skincare" class="btn">Начать путешествие</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Косметика Luminance">
+            </div>
+        </div>
+    </section>
+
+    <!-- Skincare Section -->
+    <section class="skincare" id="skincare">
+        <div class="container">
+            <h2 class="section-title">Уход за <span>кожей</span></h2>
+            <div class="skincare-content">
+                <div class="skincare-text">
+                    <h3>Сияющая кожа - наша миссия</h3>
+                    <p>Наши средства по уходу за кожей созданы с любовью и научным подходом. Мы используем только натуральные ингредиенты высочайшего качества, которые бережно заботятся о вашей коже.</p>
+                    <p>От очищения до увлажнения - каждая формула разработана для решения конкретных задач и подходит для всех типов кожи.</p>
+                    <a href="#contact" class="btn">Получить консультацию</a>
+                </div>
+                <div class="skincare-images">
+                    <div class="skincare-img">
+                        <img src="https://images.unsplash.com/photo-1556228578-9c360e1d8d34?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Омолаживающий крем">
+                        <div class="img-caption">Омолаживающий крем</div>
+                    </div>
+                    <div class="skincare-img">
+                        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Сыворотка с витамином C">
+                        <div class="img-caption">Сыворотка с витамином C</div>
+                    </div>
+                    <div class="skincare-img">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ночной крем">
+                        <div class="img-caption">Ночной крем</div>
+                    </div>
+                    <div class="skincare-img">
+                        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Очищающее средство">
+                        <div class="img-caption">Очищающее средство</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Makeup Section -->
+    <section class="makeup" id="makeup">
+        <div class="container">
+            <h2 class="section-title">Искусство <span>макияжа</span></h2>
+            <div class="makeup-content">
+                <div class="makeup-images">
+                    <div class="makeup-img">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Тональная основа">
+                        <div class="img-caption">Тональная основа</div>
+                    </div>
+                    <div class="makeup-img">
+                        <img src="https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Палетка теней">
+                        <div class="img-caption">Палетка теней</div>
+                    </div>
+                    <div class="makeup-img">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Помада">
+                        <div class="img-caption">Помада премиум-класса</div>
+                    </div>
+                    <div class="makeup-img">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Румяна">
+                        <div class="img-caption">Натуральные румяна</div>
+                    </div>
+                </div>
+                <div class="makeup-text">
+                    <h3>Выразите свою индивидуальность</h3>
+                    <p>Наша декоративная косметика создана для того, чтобы подчеркнуть вашу естественную красоту. Мы предлагаем широкую палитру оттенков, которые подойдут для любого тона кожи.</p>
+                    <p>Все продукты имеют легкую текстуру, стойкую формулу и созданы из безопасных для кожи ингредиентов.</p>
+                    <a href="#contact" class="btn">Подобрать оттенки</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Haircare Section -->
+    <section class="haircare" id="haircare">
+        <div class="container">
+            <h2 class="section-title">Уход за <span>волосами</span></h2>
+            <div class="haircare-content">
+                <div class="haircare-text">
+                    <h3>Здоровые и сияющие волосы</h3>
+                    <p>Наши средства по уходу за волосами восстанавливают, укрепляют и питают ваши волосы от корней до кончиков. Мы используем натуральные масла и экстракты, которые дарят волосам жизненную силу.</p>
+                    <p>От шампуней до масок - каждая формула создана для решения конкретных проблем с волосами.</p>
+                    <a href="#contact" class="btn">Подобрать уход</a>
+                </div>
+                <div class="haircare-images">
+                    <div class="haircare-img">
+                        <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Шампунь">
+                        <div class="img-caption">Шампунь для объема</div>
+                    </div>
+                    <div class="haircare-img">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Кондиционер">
+                        <div class="img-caption">Восстанавливающий кондиционер</div>
+                    </div>
+                    <div class="haircare-img">
+                        <img src="https://images.unsplash.com/photo-1552902865-b72c031ac5ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Масло для волос">
+                        <div class="img-caption">Питательное масло</div>
+                    </div>
+                    <div class="haircare-img">
+                        <img src="https://images.unsplash.com/photo-1595425834022-9c0c2c5c0b2e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Маска">
+                        <div class="img-caption">Интенсивная маска</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perfume Section -->
+    <section class="perfume" id="perfume">
+        <div class="container">
+            <h2 class="section-title">Искусство <span>аромата</span></h2>
+            <div class="perfume-content">
+                <div class="perfume-images">
+                    <div class="perfume-img">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Цветочный аромат">
+                        <div class="img-caption">Цветочный аромат</div>
+                    </div>
+                    <div class="perfume-img">
+                        <img src="https://images.unsplash.com/photo-1590736969954-61e21e4c4b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Восточный аромат">
+                        <div class="img-caption">Восточный аромат</div>
+                    </div>
+                    <div class="perfume-img">
+                        <img src="https://images.unsplash.com/photo-1590736969954-61e21e4c4b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Свежий аромат">
+                        <div class="img-caption">Свежий аромат</div>
+                    </div>
+                    <div class="perfume-img">
+                        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Древесный аромат">
+                        <div class="img-caption">Древесный аромат</div>
+                    </div>
+                </div>
+                <div class="perfume-text">
+                    <h3>Аромат как отражение личности</h3>
+                    <p>Наши парфюмы создаются лучшими парфюмерами мира. Каждый аромат - это история, эмоция, воспоминание. Мы используем только натуральные эфирные масла и создаем стойкие композиции.</p>
+                    <p>От нежных цветочных нот до глубоких древесных аккордов - вы обязательно найдете свой уникальный аромат.</p>
+                    <a href="#contact" class="btn">Найти свой аромат</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">О <span>нас</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Наша философия</h3>
+                    <p>Luminance — это больше чем косметика. Это философия красоты, основанной на гармонии с природой и уважении к себе. Мы создаем продукты, которые не просто улучшают внешность, но и дарят уверенность в себе.</p>
+                    <p>Наша миссия - делать красоту доступной, безопасной и осознанной. Мы против тестирования на животных и используем только экологичную упаковку.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <h4>100% натуральные ингредиенты</h4>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-recycle"></i>
+                            <h4>Экологичная упаковка</h4>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-ban"></i>
+                            <h4>Не тестируется на животных</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1522338242990-cd400f8b4d15?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="О нас">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Свяжитесь с <span>нами</span></h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Наши контакты</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Адрес</h4>
+                            <p>Бишкек, ул. Манаса, 7</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+996 (777) 399-249</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>kuchukbaevumar@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Время работы</h4>
+                            <p>Пн-Пт: 10:00 - 20:00</p>
+                            <p>Сб-Вс: 11:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Остались вопросы?</h3>
+                    <form id="contactForm">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <input type="email" placeholder="Ваш email" required>
+                        <input type="tel" placeholder="Ваш телефон">
+                        <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                        <button type="submit" class="btn">Отправить сообщение</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Luminance</h3>
+                    <p>Косметика премиум-класса, созданная для того, чтобы подчеркнуть вашу естественную красоту.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#skincare">Уход за кожей</a></li>
+                        <li><a href="#makeup">Макияж</a></li>
+                        <li><a href="#haircare">Уход за волосами</a></li>
+                        <li><a href="#perfume">Парфюмерия</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Подпишитесь на новости</h3>
+                    <p>Получайте первыми информацию о новых продуктах и акциях.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Luminance. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./index.js"></script>
+</body>
+</html>
+</body>
+</html>
